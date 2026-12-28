@@ -1,2 +1,1 @@
-# blender-roblox-police-vehicles
-A Blender project focused on creating 3D police vehicles for Roblox.
+This repository contains Blender scripts and assets for Roblox-importable police car variants.
